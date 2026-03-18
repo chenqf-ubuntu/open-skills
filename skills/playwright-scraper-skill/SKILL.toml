@@ -1,0 +1,20 @@
+[skill]
+name = "playwright-scraper-skill"
+description = "Playwright-based web scraping OpenClaw Skill with anti-bot protection. Successfully tested on complex sites like Discuss.com.hk."
+version = "1.2.0"
+author = "OpenClaw conversion"
+tags = []
+
+[[tools]]
+name = "tool_1"
+description = "Execute cd command"
+kind = "shell"
+command = "cd"
+args = {}
+
+[[tools]]
+name = "tool_2"
+description = "Execute node command"
+kind = "shell"
+command = "node"
+args = {}

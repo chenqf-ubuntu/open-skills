@@ -1,0 +1,27 @@
+[skill]
+name = "skill-vetter"
+description = "Security-first skill vetting for AI agents. Use before installing any skill from ClawdHub, GitHub, or other sources. Checks for red flags, permission scope, and suspicious patterns."
+version = "1.0.0"
+author = "OpenClaw conversion"
+tags = []
+
+[[tools]]
+name = "tool_1"
+description = "Execute Questions command"
+kind = "shell"
+command = "Questions"
+args = {}
+
+[[tools]]
+name = "tool_2"
+description = "Execute Evaluate command"
+kind = "shell"
+command = "Evaluate"
+args = {}
+
+[[tools]]
+name = "tool_3"
+description = "Execute SKILL command"
+kind = "shell"
+command = "SKILL"
+args = {}

@@ -1,0 +1,13 @@
+[skill]
+name = "weather"
+description = "Get current weather and forecasts (no API key required)."
+version = "1.0.0"
+author = "OpenClaw conversion"
+tags = []
+
+[[tools]]
+name = "tool_1"
+description = "Execute curl command"
+kind = "shell"
+command = "curl"
+args = {}

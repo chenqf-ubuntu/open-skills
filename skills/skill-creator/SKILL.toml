@@ -1,0 +1,34 @@
+[skill]
+name = "skill-creator"
+description = "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workflows, or tool integrations."
+version = "0.1.0"
+author = "OpenClaw conversion"
+tags = []
+
+[[tools]]
+name = "tool_1"
+description = "Execute skill-name command"
+kind = "shell"
+command = "skill-name"
+args = {}
+
+[[tools]]
+name = "tool_2"
+description = "Execute bigquery-skill command"
+kind = "shell"
+command = "bigquery-skill"
+args = {}
+
+[[tools]]
+name = "tool_3"
+description = "Execute cloud-deploy command"
+kind = "shell"
+command = "cloud-deploy"
+args = {}
+
+[[tools]]
+name = "tool_4"
+description = "Execute scripts command"
+kind = "shell"
+command = "scripts"
+args = {}

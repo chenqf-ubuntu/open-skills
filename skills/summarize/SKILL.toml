@@ -1,0 +1,13 @@
+[skill]
+name = "summarize"
+description = "Summarize URLs or files with the summarize CLI (web, PDFs, images, audio, YouTube)."
+version = "1.0.0"
+author = "OpenClaw conversion"
+tags = []
+
+[[tools]]
+name = "tool_1"
+description = "Execute summarize command"
+kind = "shell"
+command = "summarize"
+args = {}

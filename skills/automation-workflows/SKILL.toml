@@ -1,0 +1,6 @@
+[skill]
+name = "automation-workflows"
+description = "Design and implement automation workflows"
+version = "1.0.0"
+author = "OpenClaw conversion"
+tags = ["automation", "workflows", "n8n"]

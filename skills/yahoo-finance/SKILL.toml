@@ -1,0 +1,48 @@
+[skill]
+name = "yahoo-finance"
+description = "Get stock prices, quotes, fundamentals, earnings, options, dividends, and analyst ratings using Yahoo Finance. Uses yfinance library - no API key required."
+version = "1.0.0"
+author = "OpenClaw conversion"
+tags = []
+
+[[tools]]
+name = "tool_1"
+description = "Execute uv command"
+kind = "shell"
+command = "uv"
+args = {}
+
+[[tools]]
+name = "tool_2"
+description = "Execute curl command"
+kind = "shell"
+command = "curl"
+args = {}
+
+[[tools]]
+name = "tool_3"
+description = "Execute brew command"
+kind = "shell"
+command = "brew"
+args = {}
+
+[[tools]]
+name = "tool_4"
+description = "Execute pip command"
+kind = "shell"
+command = "pip"
+args = {}
+
+[[tools]]
+name = "tool_5"
+description = "Execute source command"
+kind = "shell"
+command = "source"
+args = {}
+
+[[tools]]
+name = "tool_6"
+description = "Execute yf command"
+kind = "shell"
+command = "yf"
+args = {}
