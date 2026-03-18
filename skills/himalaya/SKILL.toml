@@ -1,0 +1,13 @@
+[skill]
+name = "himalaya"
+description = "CLI to manage emails via IMAP/SMTP. Use `himalaya` to list, read, write, reply, forward, search, and organize emails from the terminal. Supports multiple accounts and message composition with MML (MIME Meta Language)."
+version = "1.0.0"
+author = "OpenClaw conversion"
+tags = []
+
+[[tools]]
+name = "tool_1"
+description = "Execute himalaya command"
+kind = "shell"
+command = "himalaya"
+args = {}

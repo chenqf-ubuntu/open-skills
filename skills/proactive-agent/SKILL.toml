@@ -1,0 +1,27 @@
+[skill]
+name = "proactive-agent"
+description = "Transform AI agents from task-followers into proactive partners that anticipate needs and continuously improve. Now with WAL Protocol, Working Buffer, Autonomous Crons, and battle-tested patterns. Part of the Hal Stack 🦞"
+version = "3.1.0"
+author = "OpenClaw conversion"
+tags = []
+
+[[tools]]
+name = "tool_1"
+description = "Execute workspace command"
+kind = "shell"
+command = "workspace"
+args = {}
+
+[[tools]]
+name = "tool_2"
+description = "Execute Human command"
+kind = "shell"
+command = "Human"
+args = {}
+
+[[tools]]
+name = "tool_3"
+description = "Execute Issue command"
+kind = "shell"
+command = "Issue"
+args = {}

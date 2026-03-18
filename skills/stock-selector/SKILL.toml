@@ -1,0 +1,6 @@
+[skill]
+name = "stock-selector"
+description = "Stock selector skill"
+version = "1.0.0"
+author = "OpenClaw conversion"
+tags = ["stocks", "finance"]

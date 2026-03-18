@@ -1,0 +1,13 @@
+[skill]
+name = "find-skills"
+description = "Helps users discover and install agent skills"
+version = "1.0.0"
+author = "OpenClaw conversion"
+tags = ["skills", "discovery", "agent"]
+
+[[tools]]
+name = "tool_1"
+description = "Execute find command"
+kind = "shell"
+command = "find"
+args = {}

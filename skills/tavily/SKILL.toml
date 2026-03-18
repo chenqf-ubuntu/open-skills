@@ -1,0 +1,20 @@
+[skill]
+name = "tavily"
+description = "AI-optimized web search using Tavily Search API. Use when you need comprehensive web research, current events lookup, domain-specific search, or AI-generated answer summaries. Tavily is optimized for LLM consumption with clean structured results, answer generation, and raw content extraction. Best for research tasks, news queries, fact-checking, and gathering authoritative sources."
+version = "1.0.0"
+author = "OpenClaw conversion"
+tags = []
+
+[[tools]]
+name = "tool_1"
+description = "Execute export command"
+kind = "shell"
+command = "export"
+args = {}
+
+[[tools]]
+name = "tool_2"
+description = "Execute scripts command"
+kind = "shell"
+command = "scripts"
+args = {}

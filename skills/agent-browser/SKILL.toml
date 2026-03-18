@@ -1,0 +1,27 @@
+[skill]
+name = "Agent Browser"
+description = "A fast Rust-based headless browser automation CLI with Node.js fallback that enables AI agents to navigate, click, type, and snapshot pages via structured commands."
+version = "0.2.0"
+author = "OpenClaw conversion"
+tags = []
+
+[[tools]]
+name = "tool_1"
+description = "Execute npm command"
+kind = "shell"
+command = "npm"
+args = {}
+
+[[tools]]
+name = "tool_2"
+description = "Execute git command"
+kind = "shell"
+command = "git"
+args = {}
+
+[[tools]]
+name = "tool_3"
+description = "Execute agent-browser command"
+kind = "shell"
+command = "agent-browser"
+args = {}

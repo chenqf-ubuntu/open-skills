@@ -1,0 +1,20 @@
+[skill]
+name = "stock-market-pro"
+description = ">-"
+version = "1.2.12"
+author = "OpenClaw conversion"
+tags = []
+
+[[tools]]
+name = "tool_1"
+description = "Execute uv command"
+kind = "shell"
+command = "uv"
+args = {}
+
+[[tools]]
+name = "tool_6"
+description = "Execute pip3 command"
+kind = "shell"
+command = "pip3"
+args = {}
